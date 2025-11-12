@@ -1,0 +1,8 @@
+iqoptionapi
+supabase
+psycopg2-binary
+websocket-client
+requests
+urllib3
+schedule
+thread
